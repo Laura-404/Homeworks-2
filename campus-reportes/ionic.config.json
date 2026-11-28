@@ -1,0 +1,7 @@
+{
+  "name": "campus-reportes",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
