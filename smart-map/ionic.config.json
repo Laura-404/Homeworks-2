@@ -1,0 +1,7 @@
+{
+  "name": "smart-map",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
